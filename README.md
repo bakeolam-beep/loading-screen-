@@ -36,7 +36,7 @@ The project highlights techniques commonly used in modern SaaS products while re
 
 ## Demo
 
-🌐 **Live Demo:** Add your Vercel deployment URL here.
+🌐 **Live Demo:** https://loading-screen-green.vercel.app/
 
 ### Animated Preview
 
